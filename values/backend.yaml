@@ -3,7 +3,7 @@ replicaCount: 1
 
 image:
   repository: ghcr.io/thanhlongadamo/backend
-  tag: "bootstrap"
+  tag: "3cef9d7"
   pullPolicy: Always
 
 containerPort: 3001
