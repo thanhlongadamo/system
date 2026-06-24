@@ -2,7 +2,7 @@ nameOverride: frontend
 replicaCount: 1
 
 image:
-  repository: ghcr.io/tenban-github-cua-toi/frontend
+  repository: ghcr.io/thanhlongadamo/frontend
   tag: "bootstrap"
   pullPolicy: Always
 

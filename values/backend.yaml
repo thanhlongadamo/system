@@ -2,7 +2,7 @@ nameOverride: backend
 replicaCount: 1
 
 image:
-  repository: ghcr.io/tenban-github-cua-toi/backend
+  repository: ghcr.io/thanhlongadamo/backend
   tag: "bootstrap"
   pullPolicy: Always
 

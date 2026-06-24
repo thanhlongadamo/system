@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/tenban-github-cua-toi/system.git
+    repoURL: https://github.com/thanhlongadamo/system.git
     targetRevision: main
     path: apps
     directory:

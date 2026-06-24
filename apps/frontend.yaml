@@ -6,10 +6,10 @@ metadata:
 spec:
   project: default
   sources:
-    - repoURL: https://github.com/tenban-github-cua-toi/system.git
+    - repoURL: https://github.com/thanhlongadamo/system.git
       targetRevision: main
       ref: values
-    - repoURL: https://github.com/tenban-github-cua-toi/system.git
+    - repoURL: https://github.com/thanhlongadamo/system.git
       targetRevision: main
       path: charts/webservice
       helm:
